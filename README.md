@@ -114,9 +114,6 @@ docs/              diagrams
 - CICIDS2017 as a second, modern dataset.
 - Deployment on a cloud platform.
 
-## Team
-
-Mohammed Adeen Khurshid, Mohammed Zuber Mulla, Mohammed Aziz Khazi, Moomin Mukhtar, Mohammed Zain I, Juliet Johny. HKBK College of Engineering, Bengaluru (VTU).
 
 ## License
 
