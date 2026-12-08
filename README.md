@@ -54,7 +54,7 @@ pip install matplotlib seaborn
    python -m simulation.replay_stream --count 100
    ```
 
-## Run everything with Docker, including the attack lab
+## Run everything with Docker, including the attack labs
 
 ```powershell
 python scripts/make_requirements.py
